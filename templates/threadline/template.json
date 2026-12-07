@@ -1,0 +1,103 @@
+{
+  "id": 2,
+  "slug": "threadline",
+  "name": "Threadline",
+  "category": "saas",
+  "categoryLabel": "SaaS & Software",
+  "stack": "React",
+  "layout": "saas",
+  "variant": 1,
+  "headline": "Keep the whole story together.",
+  "description": "Bring conversations, decisions, and next steps into one beautifully simple project space.",
+  "eyebrow": "A little less scattered",
+  "cta": "Explore Threadline",
+  "secondaryCta": "See how it works",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Productivity",
+    "B2B",
+    "Workspace",
+    "Light"
+  ],
+  "image": "images/workspace.jpg",
+  "imageAlt": "Bright meeting area with chairs, large windows, and an open office beyond",
+  "features": [
+    {
+      "title": "Plan with clarity",
+      "description": "A simple place to turn intentions into useful next steps."
+    },
+    {
+      "title": "Bring everyone together",
+      "description": "Share context, decisions, and work without losing the thread."
+    },
+    {
+      "title": "Make progress visible",
+      "description": "Keep an overview of the work that matters to your team."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "items": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "JIRAN FAMILY",
+    "url": "https://unsplash.com/photos/a-room-with-a-lot-of-windows-and-chairs-JjU68ibiBMs"
+  }
+}

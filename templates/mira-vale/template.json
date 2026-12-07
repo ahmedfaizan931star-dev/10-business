@@ -1,0 +1,103 @@
+{
+  "id": 11,
+  "slug": "mira-vale",
+  "name": "Mira Vale",
+  "category": "portfolio",
+  "categoryLabel": "Personal Portfolio",
+  "stack": "Vue",
+  "layout": "portfolio",
+  "variant": 0,
+  "headline": "Designing a softer digital world.",
+  "description": "Independent product designer exploring the space between clear systems and human feeling.",
+  "eyebrow": "Selected work / 2026",
+  "cta": "Explore my work",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Designer",
+    "Personal",
+    "Selected work",
+    "Dark"
+  ],
+  "image": "images/portfolio.jpg",
+  "imageAlt": "Sculptural white ceramic vase on a light textile surface",
+  "features": [
+    {
+      "title": "Product thinking",
+      "description": "Understand the context before deciding what to make."
+    },
+    {
+      "title": "Visual expression",
+      "description": "Bring clarity and personality to every point of interaction."
+    },
+    {
+      "title": "Thoughtful collaboration",
+      "description": "Work closely with people to make the details feel right."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "items": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Priscilla Du Preez",
+    "url": "https://unsplash.com/photos/white-ceramic-vase-on-white-textile-fHRzBCC3CzI"
+  }
+}

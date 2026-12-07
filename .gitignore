@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.build/
+.astro/
+test-results/
+playwright-report/
+reports/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

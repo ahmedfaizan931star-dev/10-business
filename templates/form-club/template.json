@@ -1,0 +1,103 @@
+{
+  "id": 56,
+  "slug": "form-club",
+  "name": "Form Club",
+  "category": "fitness",
+  "categoryLabel": "Fitness & Movement",
+  "stack": "React",
+  "layout": "fitness",
+  "variant": 0,
+  "headline": "Show up for yourself.",
+  "description": "Thoughtful coaching, energizing classes, and a welcoming space to build your own routine.",
+  "eyebrow": "Your next good habit",
+  "cta": "Explore the classes",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "mono",
+  "tags": [
+    "Training",
+    "Community",
+    "Movement",
+    "Light"
+  ],
+  "image": "images/fitness.jpg",
+  "imageAlt": "Training space with weights, machines, and a barbell",
+  "features": [
+    {
+      "title": "Coaching with attention",
+      "description": "Practical guidance with space to ask questions and find your level."
+    },
+    {
+      "title": "Classes that fit your day",
+      "description": "Choose from focused sessions and a flexible weekly schedule."
+    },
+    {
+      "title": "An encouraging community",
+      "description": "Feel welcome from the first hello, wherever you are starting."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "George Pagan III",
+    "url": "https://unsplash.com/photos/gym-equipment-with-weights-and-machines-UpJkZIv4fM4"
+  }
+}

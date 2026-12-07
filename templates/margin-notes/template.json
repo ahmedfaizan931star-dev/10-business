@@ -1,0 +1,103 @@
+{
+  "id": 86,
+  "slug": "margin-notes",
+  "name": "Margin Notes",
+  "category": "editorial",
+  "categoryLabel": "Editorial & Magazine",
+  "stack": "Vue",
+  "layout": "editorial",
+  "variant": 0,
+  "headline": "Good stories deserve a little space.",
+  "description": "An independent journal of design, places, and people who see things a little differently.",
+  "eyebrow": "Read slowly. Think widely.",
+  "cta": "Explore the latest issue",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Journal",
+    "Stories",
+    "Culture",
+    "Dark"
+  ],
+  "image": "images/editorial.jpg",
+  "imageAlt": "Printed magazine, a pen, and a marble-patterned phone on a light desk",
+  "features": [
+    {
+      "title": "A wider perspective",
+      "description": "Explore familiar subjects from a different, thoughtful angle."
+    },
+    {
+      "title": "Independent voices",
+      "description": "Meet people with interesting practices and something to share."
+    },
+    {
+      "title": "Worth your attention",
+      "description": "A carefully chosen collection of stories for unhurried reading."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The art of paying attention",
+      "description": "Explore familiar subjects from a different, thoughtful angle.",
+      "price": "6 minute read"
+    },
+    {
+      "name": "A room of their own",
+      "description": "Meet people with interesting practices and something to share.",
+      "price": "8 minute read"
+    },
+    {
+      "name": "Good things take their time",
+      "description": "A carefully chosen collection of stories for unhurried reading.",
+      "price": "5 minute read"
+    }
+  ],
+  "items": [
+    {
+      "name": "The art of paying attention",
+      "description": "Explore familiar subjects from a different, thoughtful angle.",
+      "price": "6 minute read"
+    },
+    {
+      "name": "A room of their own",
+      "description": "Meet people with interesting practices and something to share.",
+      "price": "8 minute read"
+    },
+    {
+      "name": "Good things take their time",
+      "description": "A carefully chosen collection of stories for unhurried reading.",
+      "price": "5 minute read"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Marissa Grootes",
+    "url": "https://unsplash.com/photos/a-magazine-with-a-marble-cover-and-a-pen-on-top-of-it-gzuk1Onzdw4"
+  }
+}

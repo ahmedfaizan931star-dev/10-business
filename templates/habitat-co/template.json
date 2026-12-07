@@ -1,0 +1,103 @@
+{
+  "id": 41,
+  "slug": "habitat-co",
+  "name": "Habitat & Co.",
+  "category": "real-estate",
+  "categoryLabel": "Real Estate",
+  "stack": "Svelte",
+  "layout": "real-estate",
+  "variant": 0,
+  "headline": "Find a place that feels like you.",
+  "description": "Thoughtfully selected homes and straightforward guidance for your next move.",
+  "eyebrow": "Homes with a sense of place",
+  "cta": "Explore the homes",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Property",
+    "Residential",
+    "Homes",
+    "Light"
+  ],
+  "image": "images/home.jpg",
+  "imageAlt": "Architectural visualization of a contemporary home with a driveway and trees",
+  "features": [
+    {
+      "title": "A considered collection",
+      "description": "Distinctive homes selected for the way they feel and function."
+    },
+    {
+      "title": "Guidance at every step",
+      "description": "Clear communication from your first questions to your next move."
+    },
+    {
+      "title": "Room for your next chapter",
+      "description": "Explore spaces that fit your priorities and everyday life."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The garden residence",
+      "description": "Distinctive homes selected for the way they feel and function.",
+      "price": "3 beds · 2 baths"
+    },
+    {
+      "name": "A bright city apartment",
+      "description": "Clear communication from your first questions to your next move.",
+      "price": "2 beds · 2 baths"
+    },
+    {
+      "name": "The courtyard home",
+      "description": "Explore spaces that fit your priorities and everyday life.",
+      "price": "4 beds · 3 baths"
+    }
+  ],
+  "items": [
+    {
+      "name": "The garden residence",
+      "description": "Distinctive homes selected for the way they feel and function.",
+      "price": "3 beds · 2 baths"
+    },
+    {
+      "name": "A bright city apartment",
+      "description": "Clear communication from your first questions to your next move.",
+      "price": "2 beds · 2 baths"
+    },
+    {
+      "name": "The courtyard home",
+      "description": "Explore spaces that fit your priorities and everyday life.",
+      "price": "4 beds · 3 baths"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Hardik Panchal",
+    "url": "https://unsplash.com/photos/modern-house-with-a-driveway-and-trees-l8JnaURsGwM"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 35,
+  "slug": "casa-lento",
+  "name": "Casa Lento",
+  "category": "hotel",
+  "categoryLabel": "Hotel & Retreat",
+  "stack": "HTML",
+  "layout": "hotel",
+  "variant": 4,
+  "headline": "Let the day unfold.",
+  "description": "An intimate retreat for long mornings, open windows, and the simple art of being here.",
+  "eyebrow": "A place for slower days",
+  "cta": "Discover your room",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Stay",
+    "Boutique",
+    "Hospitality",
+    "Light"
+  ],
+  "image": "images/hotel.jpg",
+  "imageAlt": "Infinity pool overlooking a coastal town and the ocean",
+  "features": [
+    {
+      "title": "Rooms with character",
+      "description": "Considered interiors with natural textures and room to unwind."
+    },
+    {
+      "title": "Little personal touches",
+      "description": "Thoughtful details that make your stay feel comfortable and easy."
+    },
+    {
+      "title": "A slower rhythm",
+      "description": "Space to explore, rest, and enjoy the day as it comes."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The garden room",
+      "description": "Considered interiors with natural textures and room to unwind.",
+      "price": "From $160 / night"
+    },
+    {
+      "name": "The light-filled suite",
+      "description": "Thoughtful details that make your stay feel comfortable and easy.",
+      "price": "From $240 / night"
+    },
+    {
+      "name": "The courtyard studio",
+      "description": "Space to explore, rest, and enjoy the day as it comes.",
+      "price": "From $190 / night"
+    }
+  ],
+  "items": [
+    {
+      "name": "The garden room",
+      "description": "Considered interiors with natural textures and room to unwind.",
+      "price": "From $160 / night"
+    },
+    {
+      "name": "The light-filled suite",
+      "description": "Thoughtful details that make your stay feel comfortable and easy.",
+      "price": "From $240 / night"
+    },
+    {
+      "name": "The courtyard studio",
+      "description": "Space to explore, rest, and enjoy the day as it comes.",
+      "price": "From $190 / night"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Valentin Lacoste",
+    "url": "https://unsplash.com/photos/infinity-pool-overlooking-a-coastal-town-and-ocean-wwdupTiWZ8o"
+  }
+}

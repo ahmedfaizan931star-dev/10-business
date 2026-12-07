@@ -1,0 +1,103 @@
+{
+  "id": 6,
+  "slug": "driftmark-studio",
+  "name": "Driftmark Studio",
+  "category": "agency",
+  "categoryLabel": "Creative Agency",
+  "stack": "React",
+  "layout": "agency",
+  "variant": 0,
+  "headline": "Distinct by design.",
+  "description": "We help independent brands find their voice and make their presence felt.",
+  "eyebrow": "Strategy, identity, digital",
+  "cta": "See selected work",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Branding",
+    "Studio",
+    "Creative",
+    "Light"
+  ],
+  "image": "images/agency.jpg",
+  "imageAlt": "Minimal creative desk with a laptop and carefully arranged accessories",
+  "features": [
+    {
+      "title": "Find the right direction",
+      "description": "Start with conversations, research, and a shared understanding."
+    },
+    {
+      "title": "Build a distinctive identity",
+      "description": "Shape a visual language that feels clear, confident, and your own."
+    },
+    {
+      "title": "Make it work everywhere",
+      "description": "Bring the idea to life across thoughtful digital experiences."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "items": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Dhony Koswara",
+    "url": "https://unsplash.com/photos/a-minimal-desk-setup-with-a-laptop-and-accessories-btVTuAIhvk8"
+  }
+}

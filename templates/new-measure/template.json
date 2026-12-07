@@ -1,0 +1,103 @@
+{
+  "id": 88,
+  "slug": "new-measure",
+  "name": "New Measure",
+  "category": "editorial",
+  "categoryLabel": "Editorial & Magazine",
+  "stack": "Astro",
+  "layout": "editorial",
+  "variant": 2,
+  "headline": "A fresh perspective on making things.",
+  "description": "Thoughtful conversations about design, work, and the people shaping creative culture.",
+  "eyebrow": "Independent ideas, carefully edited",
+  "cta": "Open the journal",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Journal",
+    "Stories",
+    "Culture",
+    "Dark"
+  ],
+  "image": "images/editorial.jpg",
+  "imageAlt": "Printed magazine, a pen, and a marble-patterned phone on a light desk",
+  "features": [
+    {
+      "title": "A wider perspective",
+      "description": "Explore familiar subjects from a different, thoughtful angle."
+    },
+    {
+      "title": "Independent voices",
+      "description": "Meet people with interesting practices and something to share."
+    },
+    {
+      "title": "Worth your attention",
+      "description": "A carefully chosen collection of stories for unhurried reading."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The art of paying attention",
+      "description": "Explore familiar subjects from a different, thoughtful angle.",
+      "price": "6 minute read"
+    },
+    {
+      "name": "A room of their own",
+      "description": "Meet people with interesting practices and something to share.",
+      "price": "8 minute read"
+    },
+    {
+      "name": "Good things take their time",
+      "description": "A carefully chosen collection of stories for unhurried reading.",
+      "price": "5 minute read"
+    }
+  ],
+  "items": [
+    {
+      "name": "The art of paying attention",
+      "description": "Explore familiar subjects from a different, thoughtful angle.",
+      "price": "6 minute read"
+    },
+    {
+      "name": "A room of their own",
+      "description": "Meet people with interesting practices and something to share.",
+      "price": "8 minute read"
+    },
+    {
+      "name": "Good things take their time",
+      "description": "A carefully chosen collection of stories for unhurried reading.",
+      "price": "5 minute read"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Marissa Grootes",
+    "url": "https://unsplash.com/photos/a-magazine-with-a-marble-cover-and-a-pen-on-top-of-it-gzuk1Onzdw4"
+  }
+}

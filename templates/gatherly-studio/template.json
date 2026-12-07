@@ -1,0 +1,103 @@
+{
+  "id": 5,
+  "slug": "gatherly-studio",
+  "name": "Gatherly Studio",
+  "category": "saas",
+  "categoryLabel": "SaaS & Software",
+  "stack": "Astro",
+  "layout": "saas",
+  "variant": 4,
+  "headline": "Good work starts in one place.",
+  "description": "A shared workspace for creative teams to collect references, exchange feedback, and ship.",
+  "eyebrow": "Your next idea lives here",
+  "cta": "Open your studio",
+  "secondaryCta": "See how it works",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "sans",
+  "tags": [
+    "Productivity",
+    "B2B",
+    "Workspace",
+    "Dark"
+  ],
+  "image": "images/workspace.jpg",
+  "imageAlt": "Bright meeting area with chairs, large windows, and an open office beyond",
+  "features": [
+    {
+      "title": "Plan with clarity",
+      "description": "A simple place to turn intentions into useful next steps."
+    },
+    {
+      "title": "Bring everyone together",
+      "description": "Share context, decisions, and work without losing the thread."
+    },
+    {
+      "title": "Make progress visible",
+      "description": "Keep an overview of the work that matters to your team."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "items": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "JIRAN FAMILY",
+    "url": "https://unsplash.com/photos/a-room-with-a-lot-of-windows-and-chairs-JjU68ibiBMs"
+  }
+}

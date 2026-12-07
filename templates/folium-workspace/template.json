@@ -1,0 +1,103 @@
+{
+  "id": 1,
+  "slug": "folium-workspace",
+  "name": "Folium Workspace",
+  "category": "saas",
+  "categoryLabel": "SaaS & Software",
+  "stack": "HTML",
+  "layout": "saas",
+  "variant": 0,
+  "headline": "Room for your best work.",
+  "description": "A calm home for projects, notes, and the people moving them forward.",
+  "eyebrow": "Projects without the noise",
+  "cta": "Start a workspace",
+  "secondaryCta": "See how it works",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "mono",
+  "tags": [
+    "Productivity",
+    "B2B",
+    "Workspace",
+    "Light"
+  ],
+  "image": "images/workspace.jpg",
+  "imageAlt": "Bright meeting area with chairs, large windows, and an open office beyond",
+  "features": [
+    {
+      "title": "Plan with clarity",
+      "description": "A simple place to turn intentions into useful next steps."
+    },
+    {
+      "title": "Bring everyone together",
+      "description": "Share context, decisions, and work without losing the thread."
+    },
+    {
+      "title": "Make progress visible",
+      "description": "Keep an overview of the work that matters to your team."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "items": [
+    {
+      "name": "Personal",
+      "description": "A simple place to turn intentions into useful next steps.",
+      "price": "$12 / month"
+    },
+    {
+      "name": "Studio",
+      "description": "Share context, decisions, and work without losing the thread.",
+      "price": "$24 / month"
+    },
+    {
+      "name": "Team",
+      "description": "Keep an overview of the work that matters to your team.",
+      "price": "$48 / month"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "JIRAN FAMILY",
+    "url": "https://unsplash.com/photos/a-room-with-a-lot-of-windows-and-chairs-JjU68ibiBMs"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 53,
+  "slug": "moss-moon",
+  "name": "Moss & Moon",
+  "category": "wellness",
+  "categoryLabel": "Wellness & Self-care",
+  "stack": "Vue",
+  "layout": "wellness",
+  "variant": 2,
+  "headline": "Come back to your own rhythm.",
+  "description": "A welcoming studio for movement, reflection, and the everyday practice of slowing down.",
+  "eyebrow": "A gentler way to make space",
+  "cta": "Find your practice",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Studio",
+    "Mindful",
+    "Lifestyle",
+    "Dark"
+  ],
+  "image": "images/wellness.jpg",
+  "imageAlt": "Close-up of green tropical leaves with delicate veins",
+  "features": [
+    {
+      "title": "Room to slow down",
+      "description": "Create a little space between the demands of an ordinary day."
+    },
+    {
+      "title": "A welcoming approach",
+      "description": "Explore practices with guidance that respects your comfort."
+    },
+    {
+      "title": "Your own rhythm",
+      "description": "Choose experiences that fit the way you want to spend your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "okeykat",
+    "url": "https://unsplash.com/photos/green-leaves-TMAmQlA8tCQ"
+  }
+}

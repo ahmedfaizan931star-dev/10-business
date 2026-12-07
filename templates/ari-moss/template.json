@@ -1,0 +1,103 @@
+{
+  "id": 15,
+  "slug": "ari-moss",
+  "name": "Ari Moss",
+  "category": "portfolio",
+  "categoryLabel": "Personal Portfolio",
+  "stack": "React",
+  "layout": "portfolio",
+  "variant": 4,
+  "headline": "Small details. A bigger feeling.",
+  "description": "A collection of digital experiences, identities, and experiments built with intention.",
+  "eyebrow": "Design notes & selected work",
+  "cta": "View the collection",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Designer",
+    "Personal",
+    "Selected work",
+    "Light"
+  ],
+  "image": "images/portfolio.jpg",
+  "imageAlt": "Sculptural white ceramic vase on a light textile surface",
+  "features": [
+    {
+      "title": "Product thinking",
+      "description": "Understand the context before deciding what to make."
+    },
+    {
+      "title": "Visual expression",
+      "description": "Bring clarity and personality to every point of interaction."
+    },
+    {
+      "title": "Thoughtful collaboration",
+      "description": "Work closely with people to make the details feel right."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "items": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Priscilla Du Preez",
+    "url": "https://unsplash.com/photos/white-ceramic-vase-on-white-textile-fHRzBCC3CzI"
+  }
+}

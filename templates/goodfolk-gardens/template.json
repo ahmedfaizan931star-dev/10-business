@@ -1,0 +1,103 @@
+{
+  "id": 96,
+  "slug": "goodfolk-gardens",
+  "name": "Goodfolk Gardens",
+  "category": "local-service",
+  "categoryLabel": "Local Services",
+  "stack": "Astro",
+  "layout": "local-service",
+  "variant": 0,
+  "headline": "Bring a little more life outside.",
+  "description": "Thoughtful garden care and seasonal planting for the places you love coming home to.",
+  "eyebrow": "Your neighborhood garden team",
+  "cta": "Explore our services",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Local",
+    "Home",
+    "Services",
+    "Dark"
+  ],
+  "image": "images/garden.jpg",
+  "imageAlt": "Green garden plants and flowers surrounding a sheltered patio",
+  "features": [
+    {
+      "title": "A friendly first conversation",
+      "description": "Tell us what you need and what a good result looks like to you."
+    },
+    {
+      "title": "Clear, thoughtful planning",
+      "description": "Understand the steps, the timing, and the scope before we begin."
+    },
+    {
+      "title": "Care in the small details",
+      "description": "Practical help delivered with respect for your home and your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "items": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Roxana Crusemire",
+    "url": "https://unsplash.com/photos/a-garden-filled-with-lots-of-plants-and-flowers-TW6sBJnZqOw"
+  }
+}

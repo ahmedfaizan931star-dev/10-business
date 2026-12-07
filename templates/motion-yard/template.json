@@ -1,0 +1,103 @@
+{
+  "id": 58,
+  "slug": "motion-yard",
+  "name": "Motion Yard",
+  "category": "fitness",
+  "categoryLabel": "Fitness & Movement",
+  "stack": "Svelte",
+  "layout": "fitness",
+  "variant": 2,
+  "headline": "A little stronger, together.",
+  "description": "Small-group training that meets you where you are and gives you room to grow.",
+  "eyebrow": "Make movement part of your day",
+  "cta": "Meet the coaches",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "sans",
+  "tags": [
+    "Training",
+    "Community",
+    "Movement",
+    "Light"
+  ],
+  "image": "images/fitness.jpg",
+  "imageAlt": "Training space with weights, machines, and a barbell",
+  "features": [
+    {
+      "title": "Coaching with attention",
+      "description": "Practical guidance with space to ask questions and find your level."
+    },
+    {
+      "title": "Classes that fit your day",
+      "description": "Choose from focused sessions and a flexible weekly schedule."
+    },
+    {
+      "title": "An encouraging community",
+      "description": "Feel welcome from the first hello, wherever you are starting."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "George Pagan III",
+    "url": "https://unsplash.com/photos/gym-equipment-with-weights-and-machines-UpJkZIv4fM4"
+  }
+}

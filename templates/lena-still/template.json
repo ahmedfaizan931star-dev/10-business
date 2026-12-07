@@ -1,0 +1,103 @@
+{
+  "id": 91,
+  "slug": "lena-still",
+  "name": "Lena Still",
+  "category": "photography",
+  "categoryLabel": "Photography",
+  "stack": "Svelte",
+  "layout": "photography",
+  "variant": 0,
+  "headline": "The moments in between.",
+  "description": "Photographic stories shaped by natural light, honest connection, and quiet observation.",
+  "eyebrow": "Editorial & lifestyle photography",
+  "cta": "View the photographs",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Photography",
+    "Editorial",
+    "Visual",
+    "Light"
+  ],
+  "image": "images/photography.jpg",
+  "imageAlt": "Analog photography equipment and a camera arranged on a table",
+  "features": [
+    {
+      "title": "A thoughtful eye",
+      "description": "Natural light, considered compositions, and patient observation."
+    },
+    {
+      "title": "Room to be yourself",
+      "description": "An unhurried approach that makes space for real personality."
+    },
+    {
+      "title": "Stories in the details",
+      "description": "Small moments and subtle textures that give a picture its feeling."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "items": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Nagy Arnold",
+    "url": "https://unsplash.com/photos/a-camera-on-a-table-s2E0QEZiuOU"
+  }
+}

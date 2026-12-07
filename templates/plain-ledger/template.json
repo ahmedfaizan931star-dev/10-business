@@ -1,0 +1,103 @@
+{
+  "id": 77,
+  "slug": "plain-ledger",
+  "name": "Plain Ledger",
+  "category": "finance",
+  "categoryLabel": "Finance & Planning",
+  "stack": "React",
+  "layout": "finance",
+  "variant": 1,
+  "headline": "Less guessing. More clarity.",
+  "description": "Simple tools to help independent businesses understand the numbers behind their work.",
+  "eyebrow": "Make sense of your next step",
+  "cta": "See how it works",
+  "secondaryCta": "See how it works",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Finance",
+    "Dashboard",
+    "Planning",
+    "Light"
+  ],
+  "image": "images/skyline.jpg",
+  "imageAlt": "New York skyline with One World Trade Center during daytime",
+  "features": [
+    {
+      "title": "See the whole picture",
+      "description": "Bring your budgets and categories into a clear overview."
+    },
+    {
+      "title": "Plan with intention",
+      "description": "Give your next goal a little structure and room to adapt."
+    },
+    {
+      "title": "Keep everyday things organized",
+      "description": "Find the details you need without the clutter you do not."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Everyday overview",
+      "description": "Bring your budgets and categories into a clear overview.",
+      "price": "Personal"
+    },
+    {
+      "name": "Goals & plans",
+      "description": "Give your next goal a little structure and room to adapt.",
+      "price": "Personal"
+    },
+    {
+      "name": "Shared workspace",
+      "description": "Find the details you need without the clutter you do not.",
+      "price": "Business"
+    }
+  ],
+  "items": [
+    {
+      "name": "Everyday overview",
+      "description": "Bring your budgets and categories into a clear overview.",
+      "price": "Personal"
+    },
+    {
+      "name": "Goals & plans",
+      "description": "Give your next goal a little structure and room to adapt.",
+      "price": "Personal"
+    },
+    {
+      "name": "Shared workspace",
+      "description": "Find the details you need without the clutter you do not.",
+      "price": "Business"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Lucas Franco",
+    "url": "https://unsplash.com/photos/city-skyline-during-daytime-aRTjFXs6HNc"
+  }
+}

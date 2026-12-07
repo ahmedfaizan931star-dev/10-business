@@ -1,0 +1,103 @@
+{
+  "id": 27,
+  "slug": "daybreak-roasters",
+  "name": "Daybreak Roasters",
+  "category": "cafe",
+  "categoryLabel": "Café & Coffee",
+  "stack": "React",
+  "layout": "cafe",
+  "variant": 1,
+  "headline": "Good days begin here.",
+  "description": "A neighborhood coffee bar celebrating great beans, friendly faces, and fresh starts.",
+  "eyebrow": "Roasted with care",
+  "cta": "Explore our coffees",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Coffee",
+    "Neighborhood",
+    "Food",
+    "Light"
+  ],
+  "image": "images/coffee.jpg",
+  "imageAlt": "Ceramic cup of coffee with latte art on a café table",
+  "features": [
+    {
+      "title": "Carefully brewed",
+      "description": "A considered coffee menu for familiar favorites and new discoveries."
+    },
+    {
+      "title": "Fresh from the kitchen",
+      "description": "Good pastries and simple bites to go with your next cup."
+    },
+    {
+      "title": "A place to pause",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "items": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Alisa Anton",
+    "url": "https://unsplash.com/photos/coffee-cup-E4reh7U7u1k"
+  }
+}

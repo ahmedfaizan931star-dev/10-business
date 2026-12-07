@@ -1,0 +1,103 @@
+{
+  "id": 37,
+  "slug": "open-atlas",
+  "name": "Open Atlas",
+  "category": "travel",
+  "categoryLabel": "Travel & Adventure",
+  "stack": "Svelte",
+  "layout": "travel",
+  "variant": 1,
+  "headline": "There is more out there.",
+  "description": "Small-group adventures that leave space for local stories, unexpected turns, and connection.",
+  "eyebrow": "Travel with a wider view",
+  "cta": "Explore destinations",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Travel",
+    "Outdoor",
+    "Experiences",
+    "Light"
+  ],
+  "image": "images/mountains.jpg",
+  "imageAlt": "Mountain landscape reflected in a lake in Glacier National Park",
+  "features": [
+    {
+      "title": "Considered itineraries",
+      "description": "A balanced mix of discovery, downtime, and room for surprises."
+    },
+    {
+      "title": "Closer to the place",
+      "description": "Local perspectives that bring meaning to the places you visit."
+    },
+    {
+      "title": "Travel your own way",
+      "description": "Choose the pace and kind of experience that feels right for you."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The mountain chapter",
+      "description": "A balanced mix of discovery, downtime, and room for surprises.",
+      "price": "5 days"
+    },
+    {
+      "name": "A coastal interlude",
+      "description": "Local perspectives that bring meaning to the places you visit.",
+      "price": "4 days"
+    },
+    {
+      "name": "The slow city weekend",
+      "description": "Choose the pace and kind of experience that feels right for you.",
+      "price": "3 days"
+    }
+  ],
+  "items": [
+    {
+      "name": "The mountain chapter",
+      "description": "A balanced mix of discovery, downtime, and room for surprises.",
+      "price": "5 days"
+    },
+    {
+      "name": "A coastal interlude",
+      "description": "Local perspectives that bring meaning to the places you visit.",
+      "price": "4 days"
+    },
+    {
+      "name": "The slow city weekend",
+      "description": "Choose the pace and kind of experience that feels right for you.",
+      "price": "3 days"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Chris Turgeon",
+    "url": "https://unsplash.com/photos/a-mountain-with-a-lake-in-front-of-it-MPerDBObIpE"
+  }
+}

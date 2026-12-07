@@ -1,0 +1,103 @@
+{
+  "id": 93,
+  "slug": "noor-light",
+  "name": "Noor Light",
+  "category": "photography",
+  "categoryLabel": "Photography",
+  "stack": "HTML",
+  "layout": "photography",
+  "variant": 2,
+  "headline": "Images that feel like something.",
+  "description": "Thoughtful portrait and brand photography with space for real personality to come through.",
+  "eyebrow": "Portraits / Stories / Details",
+  "cta": "See selected stories",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Photography",
+    "Editorial",
+    "Visual",
+    "Light"
+  ],
+  "image": "images/photography.jpg",
+  "imageAlt": "Analog photography equipment and a camera arranged on a table",
+  "features": [
+    {
+      "title": "A thoughtful eye",
+      "description": "Natural light, considered compositions, and patient observation."
+    },
+    {
+      "title": "Room to be yourself",
+      "description": "An unhurried approach that makes space for real personality."
+    },
+    {
+      "title": "Stories in the details",
+      "description": "Small moments and subtle textures that give a picture its feeling."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "items": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Nagy Arnold",
+    "url": "https://unsplash.com/photos/a-camera-on-a-table-s2E0QEZiuOU"
+  }
+}

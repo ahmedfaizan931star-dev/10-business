@@ -1,0 +1,103 @@
+{
+  "id": 26,
+  "slug": "morrow-coffee",
+  "name": "Morrow Coffee",
+  "category": "cafe",
+  "categoryLabel": "Café & Coffee",
+  "stack": "HTML",
+  "layout": "cafe",
+  "variant": 0,
+  "headline": "A better kind of morning.",
+  "description": "Thoughtful coffee, warm pastries, and a familiar place to ease into your day.",
+  "eyebrow": "Coffee & little rituals",
+  "cta": "Meet your next cup",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Coffee",
+    "Neighborhood",
+    "Food",
+    "Light"
+  ],
+  "image": "images/coffee.jpg",
+  "imageAlt": "Ceramic cup of coffee with latte art on a café table",
+  "features": [
+    {
+      "title": "Carefully brewed",
+      "description": "A considered coffee menu for familiar favorites and new discoveries."
+    },
+    {
+      "title": "Fresh from the kitchen",
+      "description": "Good pastries and simple bites to go with your next cup."
+    },
+    {
+      "title": "A place to pause",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "items": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Alisa Anton",
+    "url": "https://unsplash.com/photos/coffee-cup-E4reh7U7u1k"
+  }
+}

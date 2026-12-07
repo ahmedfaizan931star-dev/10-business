@@ -1,0 +1,102 @@
+[
+  {
+    "id": "saas",
+    "name": "SaaS & Software",
+    "count": 5
+  },
+  {
+    "id": "agency",
+    "name": "Creative Agency",
+    "count": 5
+  },
+  {
+    "id": "portfolio",
+    "name": "Personal Portfolio",
+    "count": 5
+  },
+  {
+    "id": "ecommerce",
+    "name": "E-commerce",
+    "count": 5
+  },
+  {
+    "id": "restaurant",
+    "name": "Restaurant",
+    "count": 5
+  },
+  {
+    "id": "cafe",
+    "name": "Caf\u00e9 & Coffee",
+    "count": 5
+  },
+  {
+    "id": "hotel",
+    "name": "Hotel & Retreat",
+    "count": 5
+  },
+  {
+    "id": "travel",
+    "name": "Travel & Adventure",
+    "count": 5
+  },
+  {
+    "id": "real-estate",
+    "name": "Real Estate",
+    "count": 5
+  },
+  {
+    "id": "architecture",
+    "name": "Architecture",
+    "count": 5
+  },
+  {
+    "id": "wellness",
+    "name": "Wellness & Self-care",
+    "count": 5
+  },
+  {
+    "id": "fitness",
+    "name": "Fitness & Movement",
+    "count": 5
+  },
+  {
+    "id": "education",
+    "name": "Education & Courses",
+    "count": 5
+  },
+  {
+    "id": "event",
+    "name": "Events & Conferences",
+    "count": 5
+  },
+  {
+    "id": "nonprofit",
+    "name": "Community & Nonprofit",
+    "count": 5
+  },
+  {
+    "id": "finance",
+    "name": "Finance & Planning",
+    "count": 5
+  },
+  {
+    "id": "technology",
+    "name": "Technology & Developers",
+    "count": 5
+  },
+  {
+    "id": "editorial",
+    "name": "Editorial & Magazine",
+    "count": 5
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "count": 5
+  },
+  {
+    "id": "local-service",
+    "name": "Local Services",
+    "count": 5
+  }
+]

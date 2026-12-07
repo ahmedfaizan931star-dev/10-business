@@ -1,0 +1,103 @@
+{
+  "id": 8,
+  "slug": "soft-signal",
+  "name": "Soft Signal",
+  "category": "agency",
+  "categoryLabel": "Creative Agency",
+  "stack": "Svelte",
+  "layout": "agency",
+  "variant": 2,
+  "headline": "A little unexpected. Entirely you.",
+  "description": "Brand identities and digital experiences for people building something different.",
+  "eyebrow": "Make a meaningful mark",
+  "cta": "View our work",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Branding",
+    "Studio",
+    "Creative",
+    "Light"
+  ],
+  "image": "images/agency.jpg",
+  "imageAlt": "Minimal creative desk with a laptop and carefully arranged accessories",
+  "features": [
+    {
+      "title": "Find the right direction",
+      "description": "Start with conversations, research, and a shared understanding."
+    },
+    {
+      "title": "Build a distinctive identity",
+      "description": "Shape a visual language that feels clear, confident, and your own."
+    },
+    {
+      "title": "Make it work everywhere",
+      "description": "Bring the idea to life across thoughtful digital experiences."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "items": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Dhony Koswara",
+    "url": "https://unsplash.com/photos/a-minimal-desk-setup-with-a-laptop-and-accessories-btVTuAIhvk8"
+  }
+}

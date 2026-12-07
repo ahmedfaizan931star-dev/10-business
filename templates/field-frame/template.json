@@ -1,0 +1,103 @@
+{
+  "id": 94,
+  "slug": "field-frame",
+  "name": "Field & Frame",
+  "category": "photography",
+  "categoryLabel": "Photography",
+  "stack": "React",
+  "layout": "photography",
+  "variant": 3,
+  "headline": "A different kind of picture.",
+  "description": "Visual stories for thoughtful brands, inspiring places, and people with something to say.",
+  "eyebrow": "Photography with a point of view",
+  "cta": "Browse the work",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Photography",
+    "Editorial",
+    "Visual",
+    "Light"
+  ],
+  "image": "images/photography.jpg",
+  "imageAlt": "Analog photography equipment and a camera arranged on a table",
+  "features": [
+    {
+      "title": "A thoughtful eye",
+      "description": "Natural light, considered compositions, and patient observation."
+    },
+    {
+      "title": "Room to be yourself",
+      "description": "An unhurried approach that makes space for real personality."
+    },
+    {
+      "title": "Stories in the details",
+      "description": "Small moments and subtle textures that give a picture its feeling."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "items": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Nagy Arnold",
+    "url": "https://unsplash.com/photos/a-camera-on-a-table-s2E0QEZiuOU"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 81,
+  "slug": "vectornest",
+  "name": "Vectornest",
+  "category": "technology",
+  "categoryLabel": "Technology & Developers",
+  "stack": "React",
+  "layout": "technology",
+  "variant": 0,
+  "headline": "Give your next idea a strong foundation.",
+  "description": "A focused developer platform for building, observing, and refining thoughtful digital products.",
+  "eyebrow": "Tools for what comes next",
+  "cta": "Explore the platform",
+  "secondaryCta": "See how it works",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "mono",
+  "tags": [
+    "Developer",
+    "Platform",
+    "Digital",
+    "Light"
+  ],
+  "image": "images/technology.jpg",
+  "imageAlt": "Macro photograph of a circuit board and electronic components",
+  "features": [
+    {
+      "title": "A clear starting point",
+      "description": "Explore the platform with focused guides and understandable examples."
+    },
+    {
+      "title": "Tools that work together",
+      "description": "Bring your workflow into a coherent, considered environment."
+    },
+    {
+      "title": "Details within reach",
+      "description": "See the information you need to understand and improve your work."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Build workspace",
+      "description": "Explore the platform with focused guides and understandable examples.",
+      "price": "Develop"
+    },
+    {
+      "name": "Signals overview",
+      "description": "Bring your workflow into a coherent, considered environment.",
+      "price": "Observe"
+    },
+    {
+      "name": "Release notebook",
+      "description": "See the information you need to understand and improve your work.",
+      "price": "Refine"
+    }
+  ],
+  "items": [
+    {
+      "name": "Build workspace",
+      "description": "Explore the platform with focused guides and understandable examples.",
+      "price": "Develop"
+    },
+    {
+      "name": "Signals overview",
+      "description": "Bring your workflow into a coherent, considered environment.",
+      "price": "Observe"
+    },
+    {
+      "name": "Release notebook",
+      "description": "See the information you need to understand and improve your work.",
+      "price": "Refine"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Sven Alleblas",
+    "url": "https://unsplash.com/photos/a-close-up-shot-of-a-circuit-board-ma3ypTuD88Y"
+  }
+}

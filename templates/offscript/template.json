@@ -1,0 +1,103 @@
+{
+  "id": 66,
+  "slug": "offscript",
+  "name": "OFFSCRIPT",
+  "category": "event",
+  "categoryLabel": "Events & Conferences",
+  "stack": "Svelte",
+  "layout": "event",
+  "variant": 0,
+  "headline": "Good ideas need a gathering.",
+  "description": "A design and culture meetup for interesting conversations, fresh perspectives, and new friends.",
+  "eyebrow": "A meeting of curious minds",
+  "cta": "Explore the program",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Gathering",
+    "Culture",
+    "Community",
+    "Light"
+  ],
+  "image": "images/event.jpg",
+  "imageAlt": "Stage lighting and an audience during a live music event",
+  "features": [
+    {
+      "title": "Fresh perspectives",
+      "description": "Hear thoughtful ideas from people exploring interesting questions."
+    },
+    {
+      "title": "Room for conversation",
+      "description": "Take time between sessions to talk, reflect, and exchange notes."
+    },
+    {
+      "title": "Make new connections",
+      "description": "Meet a welcoming mix of familiar faces and new collaborators."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Opening conversation",
+      "description": "Hear thoughtful ideas from people exploring interesting questions.",
+      "price": "10:00"
+    },
+    {
+      "name": "Hands-on studio",
+      "description": "Take time between sessions to talk, reflect, and exchange notes.",
+      "price": "13:30"
+    },
+    {
+      "name": "The evening exchange",
+      "description": "Meet a welcoming mix of familiar faces and new collaborators.",
+      "price": "17:00"
+    }
+  ],
+  "items": [
+    {
+      "name": "Opening conversation",
+      "description": "Hear thoughtful ideas from people exploring interesting questions.",
+      "price": "10:00"
+    },
+    {
+      "name": "Hands-on studio",
+      "description": "Take time between sessions to talk, reflect, and exchange notes.",
+      "price": "13:30"
+    },
+    {
+      "name": "The evening exchange",
+      "description": "Meet a welcoming mix of familiar faces and new collaborators.",
+      "price": "17:00"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Yvette de Wit",
+    "url": "https://unsplash.com/photos/stage-light-front-of-audience-NYrVisodQ2M"
+  }
+}

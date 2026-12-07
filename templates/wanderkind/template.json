@@ -1,0 +1,103 @@
+{
+  "id": 38,
+  "slug": "wanderkind",
+  "name": "Wanderkind",
+  "category": "travel",
+  "categoryLabel": "Travel & Adventure",
+  "stack": "Astro",
+  "layout": "travel",
+  "variant": 2,
+  "headline": "Collect moments, gently.",
+  "description": "Thoughtful escapes that bring you closer to the landscapes and communities you visit.",
+  "eyebrow": "Curious by nature",
+  "cta": "Start exploring",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Travel",
+    "Outdoor",
+    "Experiences",
+    "Dark"
+  ],
+  "image": "images/mountains.jpg",
+  "imageAlt": "Mountain landscape reflected in a lake in Glacier National Park",
+  "features": [
+    {
+      "title": "Considered itineraries",
+      "description": "A balanced mix of discovery, downtime, and room for surprises."
+    },
+    {
+      "title": "Closer to the place",
+      "description": "Local perspectives that bring meaning to the places you visit."
+    },
+    {
+      "title": "Travel your own way",
+      "description": "Choose the pace and kind of experience that feels right for you."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The mountain chapter",
+      "description": "A balanced mix of discovery, downtime, and room for surprises.",
+      "price": "5 days"
+    },
+    {
+      "name": "A coastal interlude",
+      "description": "Local perspectives that bring meaning to the places you visit.",
+      "price": "4 days"
+    },
+    {
+      "name": "The slow city weekend",
+      "description": "Choose the pace and kind of experience that feels right for you.",
+      "price": "3 days"
+    }
+  ],
+  "items": [
+    {
+      "name": "The mountain chapter",
+      "description": "A balanced mix of discovery, downtime, and room for surprises.",
+      "price": "5 days"
+    },
+    {
+      "name": "A coastal interlude",
+      "description": "Local perspectives that bring meaning to the places you visit.",
+      "price": "4 days"
+    },
+    {
+      "name": "The slow city weekend",
+      "description": "Choose the pace and kind of experience that feels right for you.",
+      "price": "3 days"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Chris Turgeon",
+    "url": "https://unsplash.com/photos/a-mountain-with-a-lake-in-front-of-it-MPerDBObIpE"
+  }
+}

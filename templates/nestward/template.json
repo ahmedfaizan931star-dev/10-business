@@ -1,0 +1,103 @@
+{
+  "id": 43,
+  "slug": "nestward",
+  "name": "Nestward",
+  "category": "real-estate",
+  "categoryLabel": "Real Estate",
+  "stack": "HTML",
+  "layout": "real-estate",
+  "variant": 2,
+  "headline": "A move in the right direction.",
+  "description": "A personal approach to finding a home, from first viewing to a fresh set of keys.",
+  "eyebrow": "Thoughtful homes. Clear advice.",
+  "cta": "Browse the collection",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Property",
+    "Residential",
+    "Homes",
+    "Light"
+  ],
+  "image": "images/home.jpg",
+  "imageAlt": "Architectural visualization of a contemporary home with a driveway and trees",
+  "features": [
+    {
+      "title": "A considered collection",
+      "description": "Distinctive homes selected for the way they feel and function."
+    },
+    {
+      "title": "Guidance at every step",
+      "description": "Clear communication from your first questions to your next move."
+    },
+    {
+      "title": "Room for your next chapter",
+      "description": "Explore spaces that fit your priorities and everyday life."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The garden residence",
+      "description": "Distinctive homes selected for the way they feel and function.",
+      "price": "3 beds · 2 baths"
+    },
+    {
+      "name": "A bright city apartment",
+      "description": "Clear communication from your first questions to your next move.",
+      "price": "2 beds · 2 baths"
+    },
+    {
+      "name": "The courtyard home",
+      "description": "Explore spaces that fit your priorities and everyday life.",
+      "price": "4 beds · 3 baths"
+    }
+  ],
+  "items": [
+    {
+      "name": "The garden residence",
+      "description": "Distinctive homes selected for the way they feel and function.",
+      "price": "3 beds · 2 baths"
+    },
+    {
+      "name": "A bright city apartment",
+      "description": "Clear communication from your first questions to your next move.",
+      "price": "2 beds · 2 baths"
+    },
+    {
+      "name": "The courtyard home",
+      "description": "Explore spaces that fit your priorities and everyday life.",
+      "price": "4 beds · 3 baths"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Hardik Panchal",
+    "url": "https://unsplash.com/photos/modern-house-with-a-driveway-and-trees-l8JnaURsGwM"
+  }
+}

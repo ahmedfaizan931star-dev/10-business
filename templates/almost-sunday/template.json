@@ -1,0 +1,103 @@
+{
+  "id": 95,
+  "slug": "almost-sunday",
+  "name": "Almost Sunday",
+  "category": "photography",
+  "categoryLabel": "Photography",
+  "stack": "Vue",
+  "layout": "photography",
+  "variant": 4,
+  "headline": "Keep the feeling.",
+  "description": "Natural, unhurried photography that celebrates the warmth and texture of everyday life.",
+  "eyebrow": "Thoughtfully seen. Gently captured.",
+  "cta": "Enter the gallery",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Photography",
+    "Editorial",
+    "Visual",
+    "Dark"
+  ],
+  "image": "images/photography.jpg",
+  "imageAlt": "Analog photography equipment and a camera arranged on a table",
+  "features": [
+    {
+      "title": "A thoughtful eye",
+      "description": "Natural light, considered compositions, and patient observation."
+    },
+    {
+      "title": "Room to be yourself",
+      "description": "An unhurried approach that makes space for real personality."
+    },
+    {
+      "title": "Stories in the details",
+      "description": "Small moments and subtle textures that give a picture its feeling."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "items": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Nagy Arnold",
+    "url": "https://unsplash.com/photos/a-camera-on-a-table-s2E0QEZiuOU"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 62,
+  "slug": "brightfield-academy",
+  "name": "Brightfield Academy",
+  "category": "education",
+  "categoryLabel": "Education & Courses",
+  "stack": "Svelte",
+  "layout": "education",
+  "variant": 1,
+  "headline": "Make room for what is next.",
+  "description": "Build useful skills through focused lessons, hands-on projects, and a supportive community.",
+  "eyebrow": "Learning with a clear purpose",
+  "cta": "Find your course",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Learning",
+    "Courses",
+    "Skills",
+    "Light"
+  ],
+  "image": "images/library.jpg",
+  "imageAlt": "Reading room and bookshelves at the State Library of New South Wales",
+  "features": [
+    {
+      "title": "Learn by making",
+      "description": "Apply new ideas through practical projects and clear exercises."
+    },
+    {
+      "title": "Choose your own pace",
+      "description": "Find an approach that fits around the rest of your life."
+    },
+    {
+      "title": "Build on each small step",
+      "description": "Follow a thoughtful path from first principles to useful skills."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Visual thinking basics",
+      "description": "Apply new ideas through practical projects and clear exercises.",
+      "price": "6 lessons"
+    },
+    {
+      "name": "Build your first website",
+      "description": "Find an approach that fits around the rest of your life.",
+      "price": "10 lessons"
+    },
+    {
+      "name": "A better creative process",
+      "description": "Follow a thoughtful path from first principles to useful skills.",
+      "price": "8 lessons"
+    }
+  ],
+  "items": [
+    {
+      "name": "Visual thinking basics",
+      "description": "Apply new ideas through practical projects and clear exercises.",
+      "price": "6 lessons"
+    },
+    {
+      "name": "Build your first website",
+      "description": "Find an approach that fits around the rest of your life.",
+      "price": "10 lessons"
+    },
+    {
+      "name": "A better creative process",
+      "description": "Follow a thoughtful path from first principles to useful skills.",
+      "price": "8 lessons"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Dominic Kurniawan Suryaputra",
+    "url": "https://unsplash.com/photos/a-large-library-filled-with-lots-of-books-vjprN8SZq14"
+  }
+}

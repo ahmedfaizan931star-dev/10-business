@@ -1,0 +1,15 @@
+Photographs in this directory are licensed separately from the application code.
+
+License: Unsplash License
+License URL: https://unsplash.com/license
+
+These images are integrated into fictional website demonstrations. They are not
+offered as a stock-photo collection or as unmodified images for sale. The code
+license does not replace or expand the photographs' separate license.
+
+Specific source pages and photographer credits: ../../docs/image-credits.md
+Machine-readable provenance and file hashes: ../../data/images.json
+
+Photographers, recognizable brands, and places shown do not endorse the
+fictional demonstration brands. Recheck project-specific permissions when
+replacing demonstration content for a real business.

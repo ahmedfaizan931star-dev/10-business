@@ -1,0 +1,103 @@
+{
+  "id": 9,
+  "slug": "matter-motion",
+  "name": "Matter & Motion",
+  "category": "agency",
+  "categoryLabel": "Creative Agency",
+  "stack": "Astro",
+  "layout": "agency",
+  "variant": 3,
+  "headline": "Ideas with somewhere to go.",
+  "description": "From first conversation to final frame, we turn clear strategy into expressive design.",
+  "eyebrow": "Design that moves forward",
+  "cta": "Meet the studio",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Branding",
+    "Studio",
+    "Creative",
+    "Dark"
+  ],
+  "image": "images/agency.jpg",
+  "imageAlt": "Minimal creative desk with a laptop and carefully arranged accessories",
+  "features": [
+    {
+      "title": "Find the right direction",
+      "description": "Start with conversations, research, and a shared understanding."
+    },
+    {
+      "title": "Build a distinctive identity",
+      "description": "Shape a visual language that feels clear, confident, and your own."
+    },
+    {
+      "title": "Make it work everywhere",
+      "description": "Bring the idea to life across thoughtful digital experiences."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "items": [
+    {
+      "name": "Brand strategy",
+      "description": "Start with conversations, research, and a shared understanding.",
+      "price": "01"
+    },
+    {
+      "name": "Visual identity",
+      "description": "Shape a visual language that feels clear, confident, and your own.",
+      "price": "02"
+    },
+    {
+      "name": "Digital experience",
+      "description": "Bring the idea to life across thoughtful digital experiences.",
+      "price": "03"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Dhony Koswara",
+    "url": "https://unsplash.com/photos/a-minimal-desk-setup-with-a-laptop-and-accessories-btVTuAIhvk8"
+  }
+}

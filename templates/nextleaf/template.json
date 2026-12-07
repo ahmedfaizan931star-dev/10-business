@@ -1,0 +1,103 @@
+{
+  "id": 64,
+  "slug": "nextleaf",
+  "name": "Nextleaf",
+  "category": "education",
+  "categoryLabel": "Education & Courses",
+  "stack": "HTML",
+  "layout": "education",
+  "variant": 3,
+  "headline": "Small lessons. New possibilities.",
+  "description": "A fresh approach to learning with clear paths, practical exercises, and your own pace.",
+  "eyebrow": "Start where you are",
+  "cta": "Browse learning paths",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Learning",
+    "Courses",
+    "Skills",
+    "Light"
+  ],
+  "image": "images/library.jpg",
+  "imageAlt": "Reading room and bookshelves at the State Library of New South Wales",
+  "features": [
+    {
+      "title": "Learn by making",
+      "description": "Apply new ideas through practical projects and clear exercises."
+    },
+    {
+      "title": "Choose your own pace",
+      "description": "Find an approach that fits around the rest of your life."
+    },
+    {
+      "title": "Build on each small step",
+      "description": "Follow a thoughtful path from first principles to useful skills."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Visual thinking basics",
+      "description": "Apply new ideas through practical projects and clear exercises.",
+      "price": "6 lessons"
+    },
+    {
+      "name": "Build your first website",
+      "description": "Find an approach that fits around the rest of your life.",
+      "price": "10 lessons"
+    },
+    {
+      "name": "A better creative process",
+      "description": "Follow a thoughtful path from first principles to useful skills.",
+      "price": "8 lessons"
+    }
+  ],
+  "items": [
+    {
+      "name": "Visual thinking basics",
+      "description": "Apply new ideas through practical projects and clear exercises.",
+      "price": "6 lessons"
+    },
+    {
+      "name": "Build your first website",
+      "description": "Find an approach that fits around the rest of your life.",
+      "price": "10 lessons"
+    },
+    {
+      "name": "A better creative process",
+      "description": "Follow a thoughtful path from first principles to useful skills.",
+      "price": "8 lessons"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Dominic Kurniawan Suryaputra",
+    "url": "https://unsplash.com/photos/a-large-library-filled-with-lots-of-books-vjprN8SZq14"
+  }
+}

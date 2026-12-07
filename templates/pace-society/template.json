@@ -1,0 +1,103 @@
+{
+  "id": 57,
+  "slug": "pace-society",
+  "name": "Pace Society",
+  "category": "fitness",
+  "categoryLabel": "Fitness & Movement",
+  "stack": "Vue",
+  "layout": "fitness",
+  "variant": 1,
+  "headline": "Find your pace. Keep going.",
+  "description": "A community-first training studio for people who want to move with purpose.",
+  "eyebrow": "Strength in showing up",
+  "cta": "Find your session",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Training",
+    "Community",
+    "Movement",
+    "Dark"
+  ],
+  "image": "images/fitness.jpg",
+  "imageAlt": "Training space with weights, machines, and a barbell",
+  "features": [
+    {
+      "title": "Coaching with attention",
+      "description": "Practical guidance with space to ask questions and find your level."
+    },
+    {
+      "title": "Classes that fit your day",
+      "description": "Choose from focused sessions and a flexible weekly schedule."
+    },
+    {
+      "title": "An encouraging community",
+      "description": "Feel welcome from the first hello, wherever you are starting."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "George Pagan III",
+    "url": "https://unsplash.com/photos/gym-equipment-with-weights-and-machines-UpJkZIv4fM4"
+  }
+}

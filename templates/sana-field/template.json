@@ -1,0 +1,103 @@
+{
+  "id": 13,
+  "slug": "sana-field",
+  "name": "Sana Field",
+  "category": "portfolio",
+  "categoryLabel": "Personal Portfolio",
+  "stack": "Astro",
+  "layout": "portfolio",
+  "variant": 2,
+  "headline": "Where clarity meets character.",
+  "description": "I partner with thoughtful teams to make useful products feel unmistakably themselves.",
+  "eyebrow": "Digital designer / Available for projects",
+  "cta": "See what I make",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Designer",
+    "Personal",
+    "Selected work",
+    "Dark"
+  ],
+  "image": "images/portfolio.jpg",
+  "imageAlt": "Sculptural white ceramic vase on a light textile surface",
+  "features": [
+    {
+      "title": "Product thinking",
+      "description": "Understand the context before deciding what to make."
+    },
+    {
+      "title": "Visual expression",
+      "description": "Bring clarity and personality to every point of interaction."
+    },
+    {
+      "title": "Thoughtful collaboration",
+      "description": "Work closely with people to make the details feel right."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "items": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Priscilla Du Preez",
+    "url": "https://unsplash.com/photos/white-ceramic-vase-on-white-textile-fHRzBCC3CzI"
+  }
+}

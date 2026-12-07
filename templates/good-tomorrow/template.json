@@ -1,0 +1,103 @@
+{
+  "id": 73,
+  "slug": "good-tomorrow",
+  "name": "Good Tomorrow",
+  "category": "nonprofit",
+  "categoryLabel": "Community & Nonprofit",
+  "stack": "React",
+  "layout": "nonprofit",
+  "variant": 2,
+  "headline": "Make your next step a meaningful one.",
+  "description": "A collective of local projects turning practical ideas into everyday community support.",
+  "eyebrow": "People helping possibilities grow",
+  "cta": "Meet the projects",
+  "secondaryCta": "Our story",
+  "accent": "#324b82",
+  "background": "#f3f5f7",
+  "foreground": "#1e2833",
+  "muted": "#566171",
+  "font": "sans",
+  "tags": [
+    "Community",
+    "Nature",
+    "Volunteer",
+    "Light"
+  ],
+  "image": "images/forest.jpg",
+  "imageAlt": "Sun rays filtering between tall trees in a forest",
+  "features": [
+    {
+      "title": "Start locally",
+      "description": "Discover practical projects in the places closest to home."
+    },
+    {
+      "title": "Share useful skills",
+      "description": "Bring what you know and learn something new along the way."
+    },
+    {
+      "title": "Make room for everyone",
+      "description": "Help create welcoming spaces where more people can take part."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The neighborhood garden",
+      "description": "Discover practical projects in the places closest to home.",
+      "price": "Community planting"
+    },
+    {
+      "name": "Tools for tomorrow",
+      "description": "Bring what you know and learn something new along the way.",
+      "price": "Skills workshop"
+    },
+    {
+      "name": "A shared green space",
+      "description": "Help create welcoming spaces where more people can take part.",
+      "price": "Local stewardship"
+    }
+  ],
+  "items": [
+    {
+      "name": "The neighborhood garden",
+      "description": "Discover practical projects in the places closest to home.",
+      "price": "Community planting"
+    },
+    {
+      "name": "Tools for tomorrow",
+      "description": "Bring what you know and learn something new along the way.",
+      "price": "Skills workshop"
+    },
+    {
+      "name": "A shared green space",
+      "description": "Help create welcoming spaces where more people can take part.",
+      "price": "Local stewardship"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Sebastian Unrau",
+    "url": "https://unsplash.com/photos/trees-on-forest-with-sun-rays-sp-p7uuT0tw"
+  }
+}

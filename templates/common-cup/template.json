@@ -1,0 +1,103 @@
+{
+  "id": 28,
+  "slug": "common-cup",
+  "name": "Common Cup",
+  "category": "cafe",
+  "categoryLabel": "Café & Coffee",
+  "stack": "Vue",
+  "layout": "cafe",
+  "variant": 2,
+  "headline": "Your usual, only better.",
+  "description": "Seasonal coffee and simple good things, made for catch-ups and quiet moments.",
+  "eyebrow": "Make yourself at home",
+  "cta": "Take a look inside",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Coffee",
+    "Neighborhood",
+    "Food",
+    "Dark"
+  ],
+  "image": "images/coffee.jpg",
+  "imageAlt": "Ceramic cup of coffee with latte art on a café table",
+  "features": [
+    {
+      "title": "Carefully brewed",
+      "description": "A considered coffee menu for familiar favorites and new discoveries."
+    },
+    {
+      "title": "Fresh from the kitchen",
+      "description": "Good pastries and simple bites to go with your next cup."
+    },
+    {
+      "title": "A place to pause",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "items": [
+    {
+      "name": "House flat white",
+      "description": "A considered coffee menu for familiar favorites and new discoveries.",
+      "price": "$4.50"
+    },
+    {
+      "name": "Seasonal filter",
+      "description": "Good pastries and simple bites to go with your next cup.",
+      "price": "$4"
+    },
+    {
+      "name": "Almond morning bun",
+      "description": "A welcoming corner for your morning ritual or afternoon catch-up.",
+      "price": "$5"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Alisa Anton",
+    "url": "https://unsplash.com/photos/coffee-cup-E4reh7U7u1k"
+  }
+}

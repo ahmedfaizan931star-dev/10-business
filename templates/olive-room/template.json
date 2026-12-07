@@ -1,0 +1,103 @@
+{
+  "id": 22,
+  "slug": "olive-room",
+  "name": "Olive Room",
+  "category": "restaurant",
+  "categoryLabel": "Restaurant",
+  "stack": "HTML",
+  "layout": "restaurant",
+  "variant": 1,
+  "headline": "Good food. Better company.",
+  "description": "A contemporary kitchen inspired by market mornings and long Mediterranean evenings.",
+  "eyebrow": "Fresh from our kitchen",
+  "cta": "Find your table",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Dining",
+    "Food",
+    "Hospitality",
+    "Light"
+  ],
+  "image": "images/restaurant.jpg",
+  "imageAlt": "Restaurant dining room in Islamabad with tables, chairs, and warm lighting",
+  "features": [
+    {
+      "title": "Led by the season",
+      "description": "A changing menu inspired by what looks good at the market."
+    },
+    {
+      "title": "Made for sharing",
+      "description": "Generous plates and little discoveries for the whole table."
+    },
+    {
+      "title": "Your kind of evening",
+      "description": "An easy atmosphere, a warm welcome, and time to enjoy it."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Roasted seasonal greens",
+      "description": "A changing menu inspired by what looks good at the market.",
+      "price": "$14"
+    },
+    {
+      "name": "Market garden plate",
+      "description": "Generous plates and little discoveries for the whole table.",
+      "price": "$22"
+    },
+    {
+      "name": "Citrus olive-oil cake",
+      "description": "An easy atmosphere, a warm welcome, and time to enjoy it.",
+      "price": "$9"
+    }
+  ],
+  "items": [
+    {
+      "name": "Roasted seasonal greens",
+      "description": "A changing menu inspired by what looks good at the market.",
+      "price": "$14"
+    },
+    {
+      "name": "Market garden plate",
+      "description": "Generous plates and little discoveries for the whole table.",
+      "price": "$22"
+    },
+    {
+      "name": "Citrus olive-oil cake",
+      "description": "An easy atmosphere, a warm welcome, and time to enjoy it.",
+      "price": "$9"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Mudassir Zaheer",
+    "url": "https://unsplash.com/photos/a-restaurant-with-tables-and-chairs-and-a-large-window-ehZ5cZZWrDg"
+  }
+}

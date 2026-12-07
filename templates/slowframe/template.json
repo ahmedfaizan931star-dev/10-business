@@ -1,0 +1,103 @@
+{
+  "id": 92,
+  "slug": "slowframe",
+  "name": "Slowframe",
+  "category": "photography",
+  "categoryLabel": "Photography",
+  "stack": "Astro",
+  "layout": "photography",
+  "variant": 1,
+  "headline": "Look a little longer.",
+  "description": "A photographic practice finding extraordinary feeling in ordinary places and passing moments.",
+  "eyebrow": "An independent photography studio",
+  "cta": "Explore the portfolio",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Photography",
+    "Editorial",
+    "Visual",
+    "Dark"
+  ],
+  "image": "images/photography.jpg",
+  "imageAlt": "Analog photography equipment and a camera arranged on a table",
+  "features": [
+    {
+      "title": "A thoughtful eye",
+      "description": "Natural light, considered compositions, and patient observation."
+    },
+    {
+      "title": "Room to be yourself",
+      "description": "An unhurried approach that makes space for real personality."
+    },
+    {
+      "title": "Stories in the details",
+      "description": "Small moments and subtle textures that give a picture its feeling."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "items": [
+    {
+      "name": "Quiet interiors",
+      "description": "Natural light, considered compositions, and patient observation.",
+      "price": "Places"
+    },
+    {
+      "name": "The open road",
+      "description": "An unhurried approach that makes space for real personality.",
+      "price": "Travel"
+    },
+    {
+      "name": "Everyday rituals",
+      "description": "Small moments and subtle textures that give a picture its feeling.",
+      "price": "Lifestyle"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Nagy Arnold",
+    "url": "https://unsplash.com/photos/a-camera-on-a-table-s2E0QEZiuOU"
+  }
+}

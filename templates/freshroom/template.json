@@ -1,0 +1,103 @@
+{
+  "id": 99,
+  "slug": "freshroom",
+  "name": "Freshroom",
+  "category": "local-service",
+  "categoryLabel": "Local Services",
+  "stack": "Vue",
+  "layout": "local-service",
+  "variant": 3,
+  "headline": "Love the space you live in.",
+  "description": "A personal approach to home organization that makes room for what matters to you.",
+  "eyebrow": "A fresh start for your space",
+  "cta": "Discover the process",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Local",
+    "Home",
+    "Services",
+    "Dark"
+  ],
+  "image": "images/garden.jpg",
+  "imageAlt": "Green garden plants and flowers surrounding a sheltered patio",
+  "features": [
+    {
+      "title": "A friendly first conversation",
+      "description": "Tell us what you need and what a good result looks like to you."
+    },
+    {
+      "title": "Clear, thoughtful planning",
+      "description": "Understand the steps, the timing, and the scope before we begin."
+    },
+    {
+      "title": "Care in the small details",
+      "description": "Practical help delivered with respect for your home and your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "items": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Roxana Crusemire",
+    "url": "https://unsplash.com/photos/a-garden-filled-with-lots-of-plants-and-flowers-TW6sBJnZqOw"
+  }
+}

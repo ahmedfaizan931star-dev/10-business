@@ -1,0 +1,103 @@
+{
+  "id": 51,
+  "slug": "softly-studio",
+  "name": "Softly Studio",
+  "category": "wellness",
+  "categoryLabel": "Wellness & Self-care",
+  "stack": "HTML",
+  "layout": "wellness",
+  "variant": 0,
+  "headline": "A little space for yourself.",
+  "description": "Gentle movement, quiet rituals, and an inviting place to reconnect with your own pace.",
+  "eyebrow": "Make room for everyday wellbeing",
+  "cta": "Explore the studio",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Studio",
+    "Mindful",
+    "Lifestyle",
+    "Light"
+  ],
+  "image": "images/wellness.jpg",
+  "imageAlt": "Close-up of green tropical leaves with delicate veins",
+  "features": [
+    {
+      "title": "Room to slow down",
+      "description": "Create a little space between the demands of an ordinary day."
+    },
+    {
+      "title": "A welcoming approach",
+      "description": "Explore practices with guidance that respects your comfort."
+    },
+    {
+      "title": "Your own rhythm",
+      "description": "Choose experiences that fit the way you want to spend your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The thoughtful details made the whole experience feel easy from the very beginning.",
+    "name": "Alex Morgan",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": true,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "okeykat",
+    "url": "https://unsplash.com/photos/green-leaves-TMAmQlA8tCQ"
+  }
+}

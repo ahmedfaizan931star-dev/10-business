@@ -1,0 +1,103 @@
+{
+  "id": 100,
+  "slug": "little-fix-studio",
+  "name": "Little Fix Studio",
+  "category": "local-service",
+  "categoryLabel": "Local Services",
+  "stack": "Svelte",
+  "layout": "local-service",
+  "variant": 4,
+  "headline": "Good help, close to home.",
+  "description": "A friendly local service for small improvements and those projects you keep meaning to finish.",
+  "eyebrow": "Thoughtful work for your home",
+  "cta": "Plan your next project",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Local",
+    "Home",
+    "Services",
+    "Light"
+  ],
+  "image": "images/garden.jpg",
+  "imageAlt": "Green garden plants and flowers surrounding a sheltered patio",
+  "features": [
+    {
+      "title": "A friendly first conversation",
+      "description": "Tell us what you need and what a good result looks like to you."
+    },
+    {
+      "title": "Clear, thoughtful planning",
+      "description": "Understand the steps, the timing, and the scope before we begin."
+    },
+    {
+      "title": "Care in the small details",
+      "description": "Practical help delivered with respect for your home and your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "items": [
+    {
+      "name": "The small refresh",
+      "description": "Tell us what you need and what a good result looks like to you.",
+      "price": "One visit"
+    },
+    {
+      "name": "The thoughtful project",
+      "description": "Understand the steps, the timing, and the scope before we begin.",
+      "price": "Tailored scope"
+    },
+    {
+      "name": "Ongoing care",
+      "description": "Practical help delivered with respect for your home and your time.",
+      "price": "Regular visits"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Roxana Crusemire",
+    "url": "https://unsplash.com/photos/a-garden-filled-with-lots-of-plants-and-flowers-TW6sBJnZqOw"
+  }
+}

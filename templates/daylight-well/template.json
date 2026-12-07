@@ -1,0 +1,103 @@
+{
+  "id": 54,
+  "slug": "daylight-well",
+  "name": "Daylight Well",
+  "category": "wellness",
+  "categoryLabel": "Wellness & Self-care",
+  "stack": "Svelte",
+  "layout": "wellness",
+  "variant": 3,
+  "headline": "Good things begin with a pause.",
+  "description": "Explore mindful classes and simple rituals designed around your comfort and curiosity.",
+  "eyebrow": "Your time, thoughtfully held",
+  "cta": "View the offerings",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Studio",
+    "Mindful",
+    "Lifestyle",
+    "Light"
+  ],
+  "image": "images/wellness.jpg",
+  "imageAlt": "Close-up of green tropical leaves with delicate veins",
+  "features": [
+    {
+      "title": "Room to slow down",
+      "description": "Create a little space between the demands of an ordinary day."
+    },
+    {
+      "title": "A welcoming approach",
+      "description": "Explore practices with guidance that respects your comfort."
+    },
+    {
+      "title": "Your own rhythm",
+      "description": "Choose experiences that fit the way you want to spend your time."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Gentle morning movement",
+      "description": "Create a little space between the demands of an ordinary day.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "The evening unwind",
+      "description": "Explore practices with guidance that respects your comfort.",
+      "price": "60 minutes"
+    },
+    {
+      "name": "A quiet weekend ritual",
+      "description": "Choose experiences that fit the way you want to spend your time.",
+      "price": "90 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "okeykat",
+    "url": "https://unsplash.com/photos/green-leaves-TMAmQlA8tCQ"
+  }
+}

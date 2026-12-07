@@ -1,0 +1,103 @@
+{
+  "id": 18,
+  "slug": "kindred-supply",
+  "name": "Kindred Supply",
+  "category": "ecommerce",
+  "categoryLabel": "E-commerce",
+  "stack": "HTML",
+  "layout": "ecommerce",
+  "variant": 2,
+  "headline": "Less, but a little lovelier.",
+  "description": "Useful essentials chosen for their shape, texture, and place in everyday life.",
+  "eyebrow": "Thoughtful things for your space",
+  "cta": "Explore essentials",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Store",
+    "Home",
+    "Lifestyle",
+    "Light"
+  ],
+  "image": "images/objects.jpg",
+  "imageAlt": "Warm wooden chair in a quiet interior",
+  "features": [
+    {
+      "title": "Thoughtful materials",
+      "description": "Tactile finishes and honest forms that settle naturally into a home."
+    },
+    {
+      "title": "Designed for daily life",
+      "description": "Useful pieces chosen for the moments that happen every day."
+    },
+    {
+      "title": "Care in every detail",
+      "description": "Considered design, from the first sketch to the finishing touch."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "A welcoming approach and a real attention to the little things. I would happily come back.",
+    "name": "Robin Lane",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The everyday vessel",
+      "description": "Tactile finishes and honest forms that settle naturally into a home.",
+      "price": "$38"
+    },
+    {
+      "name": "The reading chair",
+      "description": "Useful pieces chosen for the moments that happen every day.",
+      "price": "$240"
+    },
+    {
+      "name": "The linen throw",
+      "description": "Considered design, from the first sketch to the finishing touch.",
+      "price": "$64"
+    }
+  ],
+  "items": [
+    {
+      "name": "The everyday vessel",
+      "description": "Tactile finishes and honest forms that settle naturally into a home.",
+      "price": "$38"
+    },
+    {
+      "name": "The reading chair",
+      "description": "Useful pieces chosen for the moments that happen every day.",
+      "price": "$240"
+    },
+    {
+      "name": "The linen throw",
+      "description": "Considered design, from the first sketch to the finishing touch.",
+      "price": "$64"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Aleksandar Manasiev",
+    "url": "https://unsplash.com/photos/a-wooden-chair-in-a-room-caWcpAWoEk0"
+  }
+}

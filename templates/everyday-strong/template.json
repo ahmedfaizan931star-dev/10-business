@@ -1,0 +1,103 @@
+{
+  "id": 59,
+  "slug": "everyday-strong",
+  "name": "Everyday Strong",
+  "category": "fitness",
+  "categoryLabel": "Fitness & Movement",
+  "stack": "Astro",
+  "layout": "fitness",
+  "variant": 3,
+  "headline": "Built for your kind of progress.",
+  "description": "Clear coaching and flexible sessions to help make movement a lasting part of life.",
+  "eyebrow": "Progress is personal",
+  "cta": "Start with a class",
+  "secondaryCta": "Our story",
+  "accent": "#e4bc69",
+  "background": "#20212a",
+  "foreground": "#f8f6ee",
+  "muted": "#bfc0cb",
+  "font": "mono",
+  "tags": [
+    "Training",
+    "Community",
+    "Movement",
+    "Dark"
+  ],
+  "image": "images/fitness.jpg",
+  "imageAlt": "Training space with weights, machines, and a barbell",
+  "features": [
+    {
+      "title": "Coaching with attention",
+      "description": "Practical guidance with space to ask questions and find your level."
+    },
+    {
+      "title": "Classes that fit your day",
+      "description": "Choose from focused sessions and a flexible weekly schedule."
+    },
+    {
+      "title": "An encouraging community",
+      "description": "Feel welcome from the first hello, wherever you are starting."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Everything felt personal, carefully put together, and wonderfully straightforward.",
+    "name": "Taylor Reed",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Foundations",
+      "description": "Practical guidance with space to ask questions and find your level.",
+      "price": "45 minutes"
+    },
+    {
+      "name": "Strength & flow",
+      "description": "Choose from focused sessions and a flexible weekly schedule.",
+      "price": "50 minutes"
+    },
+    {
+      "name": "Weekend circuit",
+      "description": "Feel welcome from the first hello, wherever you are starting.",
+      "price": "60 minutes"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "George Pagan III",
+    "url": "https://unsplash.com/photos/gym-equipment-with-weights-and-machines-UpJkZIv4fM4"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 12,
+  "slug": "eli-north",
+  "name": "Eli North",
+  "category": "portfolio",
+  "categoryLabel": "Personal Portfolio",
+  "stack": "Svelte",
+  "layout": "portfolio",
+  "variant": 1,
+  "headline": "Simple ideas. Carefully made.",
+  "description": "A multidisciplinary designer shaping identities, interfaces, and everyday experiences.",
+  "eyebrow": "Designer & curious observer",
+  "cta": "View selected projects",
+  "secondaryCta": "Our story",
+  "accent": "#9c3d5b",
+  "background": "#fcf1ef",
+  "foreground": "#31272d",
+  "muted": "#6f5e67",
+  "font": "serif",
+  "tags": [
+    "Designer",
+    "Personal",
+    "Selected work",
+    "Light"
+  ],
+  "image": "images/portfolio.jpg",
+  "imageAlt": "Sculptural white ceramic vase on a light textile surface",
+  "features": [
+    {
+      "title": "Product thinking",
+      "description": "Understand the context before deciding what to make."
+    },
+    {
+      "title": "Visual expression",
+      "description": "Bring clarity and personality to every point of interaction."
+    },
+    {
+      "title": "Thoughtful collaboration",
+      "description": "Work closely with people to make the details feel right."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "items": [
+    {
+      "name": "A calmer workspace",
+      "description": "Understand the context before deciding what to make.",
+      "price": "Product design"
+    },
+    {
+      "name": "Objects for everyday",
+      "description": "Bring clarity and personality to every point of interaction.",
+      "price": "Brand identity"
+    },
+    {
+      "name": "A new way to explore",
+      "description": "Work closely with people to make the details feel right.",
+      "price": "Digital experience"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Priscilla Du Preez",
+    "url": "https://unsplash.com/photos/white-ceramic-vase-on-white-textile-fHRzBCC3CzI"
+  }
+}

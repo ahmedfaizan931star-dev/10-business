@@ -1,0 +1,103 @@
+{
+  "id": 20,
+  "slug": "oat-earth",
+  "name": "Oat & Earth",
+  "category": "ecommerce",
+  "categoryLabel": "E-commerce",
+  "stack": "Vue",
+  "layout": "ecommerce",
+  "variant": 4,
+  "headline": "Natural by nature.",
+  "description": "Soft textures, grounding colors, and beautifully useful objects for modern homes.",
+  "eyebrow": "Live a little more naturally",
+  "cta": "Shop the latest",
+  "secondaryCta": "Our story",
+  "accent": "#b6d89d",
+  "background": "#18221e",
+  "foreground": "#f5f7ef",
+  "muted": "#bac9bd",
+  "font": "sans",
+  "tags": [
+    "Store",
+    "Home",
+    "Lifestyle",
+    "Dark"
+  ],
+  "image": "images/objects.jpg",
+  "imageAlt": "Warm wooden chair in a quiet interior",
+  "features": [
+    {
+      "title": "Thoughtful materials",
+      "description": "Tactile finishes and honest forms that settle naturally into a home."
+    },
+    {
+      "title": "Designed for daily life",
+      "description": "Useful pieces chosen for the moments that happen every day."
+    },
+    {
+      "title": "Care in every detail",
+      "description": "Considered design, from the first sketch to the finishing touch."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "The care behind the work comes through in every detail. A lovely experience from start to finish.",
+    "name": "Casey Park",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The everyday vessel",
+      "description": "Tactile finishes and honest forms that settle naturally into a home.",
+      "price": "$38"
+    },
+    {
+      "name": "The reading chair",
+      "description": "Useful pieces chosen for the moments that happen every day.",
+      "price": "$240"
+    },
+    {
+      "name": "The linen throw",
+      "description": "Considered design, from the first sketch to the finishing touch.",
+      "price": "$64"
+    }
+  ],
+  "items": [
+    {
+      "name": "The everyday vessel",
+      "description": "Tactile finishes and honest forms that settle naturally into a home.",
+      "price": "$38"
+    },
+    {
+      "name": "The reading chair",
+      "description": "Useful pieces chosen for the moments that happen every day.",
+      "price": "$240"
+    },
+    {
+      "name": "The linen throw",
+      "description": "Considered design, from the first sketch to the finishing touch.",
+      "price": "$64"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Aleksandar Manasiev",
+    "url": "https://unsplash.com/photos/a-wooden-chair-in-a-room-caWcpAWoEk0"
+  }
+}

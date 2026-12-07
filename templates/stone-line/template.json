@@ -1,0 +1,103 @@
+{
+  "id": 47,
+  "slug": "stone-line",
+  "name": "Stone & Line",
+  "category": "architecture",
+  "categoryLabel": "Architecture",
+  "stack": "HTML",
+  "layout": "architecture",
+  "variant": 1,
+  "headline": "Built around the way we live.",
+  "description": "We create thoughtful buildings with clear purpose and a lasting connection to place.",
+  "eyebrow": "Architecture with intention",
+  "cta": "View selected projects",
+  "secondaryCta": "Our story",
+  "accent": "#bd4c32",
+  "background": "#f7f4ec",
+  "foreground": "#20241f",
+  "muted": "#5c625a",
+  "font": "serif",
+  "tags": [
+    "Architecture",
+    "Interior",
+    "Studio",
+    "Light"
+  ],
+  "image": "images/architecture.jpg",
+  "imageAlt": "Modern building facade with strong architectural lines in Belgrade",
+  "features": [
+    {
+      "title": "Listen to the place",
+      "description": "Understand the landscape, the context, and the people it serves."
+    },
+    {
+      "title": "Explore the possibilities",
+      "description": "Develop ideas through drawing, models, and open conversation."
+    },
+    {
+      "title": "Resolve the details",
+      "description": "Bring materials, light, and practical requirements into balance."
+    }
+  ],
+  "stats": [
+    {
+      "value": "01",
+      "label": "A thoughtful beginning"
+    },
+    {
+      "value": "02",
+      "label": "Care in every detail"
+    },
+    {
+      "value": "03",
+      "label": "Room for what is next"
+    }
+  ],
+  "testimonial": {
+    "quote": "Clear, considered, and full of character. It was exactly the kind of experience I was hoping for.",
+    "name": "Jamie Ellis",
+    "role": "Fictional demo customer"
+  },
+  "products": [
+    {
+      "name": "The courtyard house",
+      "description": "Understand the landscape, the context, and the people it serves.",
+      "price": "Residential"
+    },
+    {
+      "name": "A neighborhood workshop",
+      "description": "Develop ideas through drawing, models, and open conversation.",
+      "price": "Community"
+    },
+    {
+      "name": "Rooms for a growing family",
+      "description": "Bring materials, light, and practical requirements into balance.",
+      "price": "Interiors"
+    }
+  ],
+  "items": [
+    {
+      "name": "The courtyard house",
+      "description": "Understand the landscape, the context, and the people it serves.",
+      "price": "Residential"
+    },
+    {
+      "name": "A neighborhood workshop",
+      "description": "Develop ideas through drawing, models, and open conversation.",
+      "price": "Community"
+    },
+    {
+      "name": "Rooms for a growing family",
+      "description": "Bring materials, light, and practical requirements into balance.",
+      "price": "Interiors"
+    }
+  ],
+  "demo": true,
+  "demoNotice": "Fictional demonstration brand. Prices, testimonials, schedules, and offerings are illustrative.",
+  "featured": false,
+  "license": "MIT (code); separate Unsplash license for photographs",
+  "imageCredit": {
+    "name": "Slipscape",
+    "url": "https://unsplash.com/photos/modern-architecture-showcases-a-buildings-exterior-detail-6_ntOYVCQgA"
+  }
+}
