@@ -34,3 +34,7 @@ Assets are 1,200 × 900 pixels and are served from this repository. They do not 
 Total image assets: **20**. Combined size: **3,660,376 bytes**.
 
 To refresh the exact source assets, run `python data/prepare-images.py` with Pillow installed. Routine builds use the checked-in images and require no image-service credentials or network access.
+
+## Supplementary signage assets
+
+Two additional signage-focused photographs—a hanging storefront open sign by Tim Mossholder and a coffee neon sign by Nick Fewings—are available in [`public/signage/`](../public/signage/README.md). The pack's README records original source and photographer links, the standard Unsplash License, local image links, alt text, dimensions, byte sizes, and SHA-256 hashes. These optional assets total **213,868 bytes** and supplement the 20 catalogue photographs above.

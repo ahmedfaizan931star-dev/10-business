@@ -66,6 +66,8 @@ if __name__=='__main__':
  for i in images:
   credits.append(f"| `{i['file']}` | {i['photographer']} | [{i['alt']}]({i['sourceUrl']}) | [Unsplash]({i['licenseUrl']}) |")
  credits+=['',f"Total image assets: **{len(images)}**. Combined size: **{sum(i['bytes'] for i in images):,} bytes**.",'',
- 'To refresh the exact source assets, run `python data/prepare-images.py` with Pillow installed. Routine builds use the checked-in images and require no image-service credentials or network access.','']
+ 'To refresh the exact source assets, run `python data/prepare-images.py` with Pillow installed. Routine builds use the checked-in images and require no image-service credentials or network access.','',
+ '## Supplementary signage assets','',
+ "Two additional signage-focused photographs—a hanging storefront open sign by Tim Mossholder and a coffee neon sign by Nick Fewings—are available in [`public/signage/`](../public/signage/README.md). The pack's README records original source and photographer links, the standard Unsplash License, local image links, alt text, dimensions, byte sizes, and SHA-256 hashes. These optional assets total **213,868 bytes** and supplement the 20 catalogue photographs above.",'']
  (ROOT/'docs'/'image-credits.md').write_text('\n'.join(credits))
  print(f"Saved {len(images)} images; {sum(i['bytes'] for i in images):,} bytes total.")
